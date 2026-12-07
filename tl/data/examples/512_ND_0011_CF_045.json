@@ -1,0 +1,74 @@
+{
+ "image": {
+  "filename": "512_ND_0011_CF_045.jpg",
+  "imsize": [
+   1920,
+   1080
+  ]
+ },
+ "annotation": [
+  {
+   "class": "traffic_light",
+   "box": [
+    978,
+    104,
+    1055,
+    126
+   ],
+   "type": "car",
+   "light_count": "4",
+   "attribute": [
+    {
+     "red": "on",
+     "yellow": "off",
+     "green": "off",
+     "left_arrow": "on",
+     "others_arrow": "off",
+     "x_light": "off"
+    }
+   ]
+  },
+  {
+   "class": "traffic_light",
+   "box": [
+    1062,
+    102,
+    1140,
+    124
+   ],
+   "type": "car",
+   "light_count": "4",
+   "attribute": [
+    {
+     "red": "on",
+     "yellow": "off",
+     "green": "off",
+     "left_arrow": "on",
+     "others_arrow": "off",
+     "x_light": "off"
+    }
+   ]
+  },
+  {
+   "class": "traffic_light",
+   "box": [
+    434,
+    260,
+    451,
+    285
+   ],
+   "type": "ped",
+   "light_count": "2",
+   "attribute": [
+    {
+     "red": "on",
+     "yellow": "off",
+     "green": "off",
+     "left_arrow": "off",
+     "others_arrow": "off",
+     "x_light": "off"
+    }
+   ]
+  }
+ ]
+}
